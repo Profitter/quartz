@@ -45,8 +45,9 @@ description: Kaede Wiki 是枫的公开技术知识库与对外展示窗口，�
 <li><a href="/workflows/anime-ass-font-embed/"><span class="home-item-title">动漫 ASS 字体嵌入</span><span class="home-item-note">MKV + 字幕 + 字体，合成单文件</span></a></li>
 </ul>
 </section>
-<section class="home-block"><header class="home-block-head"><h2>博客</h2><a href="/blog/">全部 2 篇</a></header>
+<section class="home-block"><header class="home-block-head"><h2>博客</h2><a href="/blog/">全部 3 篇</a></header>
 <ul class="home-list">
+<li><a href="/blog/8505-migration"><span class="home-item-title">8505 小主机崩了，整盘迁到 M920x</span><span class="home-item-note">电源浪涌、亮机 U 与 3 天 21 小时停机</span></a></li>
 <li><a href="/blog/hermes-hooks"><span class="home-item-title">我给自己的 agent 装了五个 hook</span><span class="home-item-note">装完后，第一条测试命令就被自己的护栏拦住了</span></a></li>
 <li><a href="/blog/quartz-wiki"><span class="home-item-title">给 Obsidian 知识库选静态站点</span><span class="home-item-note">Hugo、Astro 与 Quartz 5 的取舍和两个坑</span></a></li>
 </ul>
@@ -55,10 +56,10 @@ description: Kaede Wiki 是枫的公开技术知识库与对外展示窗口，�
 </div>
 <aside class="home-side">
 <section><h2>最近更新</h2><ol class="home-recent">
+<li><time datetime="2026-12-11">2026-12-11</time><a href="/blog/8505-migration">8505 小主机崩了，整盘迁到 M920x</a></li>
 <li><time datetime="2026-12-11">2026-12-11</time><a href="/blog/quartz-wiki">给 Obsidian 知识库选静态站点</a></li>
 <li><time datetime="2026-12-11">2026-12-11</time><a href="/blog/hermes-hooks">我给自己的 agent 装了五个 hook</a></li>
 <li><time datetime="2026-12-11">2026-12-11</time><a href="/workflows/impeccable-design-hooks/">Impeccable 设计 hook</a></li>
-<li><time datetime="2026-12-11">2026-12-11</time><a href="/workflows/hermes-event-hooks/">Hermes 事件 hook</a></li>
 </ol></section>
 <section class="home-about" id="about"><h2>关于</h2><p>Kaede Wiki 是枫的公开知识库与对外展示窗口：用 Obsidian 写，用 Quartz 发布，内容以可复现的技术实践为主。</p><a href="https://github.com/Profitter/kaede-wiki">源码仓库</a></section>
 </aside>
