@@ -1,6 +1,8 @@
 ---
 title: 动漫 ASS 字体嵌入 Workflow
 created: 2026-06-03
+published: 2026-06-03
+modified: 2026-12-11
 updated: 2026-12-11
 type: workflow
 tags: [anime, mkv, ass, subtitles, fonts, mkvtoolnix, tmdb, workflow]
